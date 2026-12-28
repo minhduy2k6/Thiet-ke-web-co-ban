@@ -1,0 +1,32 @@
+SPORT.COURT - TOM TAT KIEN TRUC
+===============================
+
+Ung dung demo HTML/CSS/JavaScript, khong co backend. Chay index.html tren cung
+origin de cac trang chia se localStorage.
+
+Ba khu vuc
+----------
+- index.html: gioi thieu, ve chung toi, lien he, dang nhap va dang ky.
+- SPORT_COURT_hoan_chinh_bo_ve_trang_chu.html: tim san va dat san cho khach.
+- chusan.html: quan ly san, khung gio, doanh thu va rut tien cho chu san.
+
+Tai khoan demo
+--------------
+- Chu san: chusan@sportcourt.vn / chusan123
+- Khach: demo@sportcourt.vn / 123456
+
+Du lieu dung chung qua SC trong auth.js
+-----------------------------------------
+- sc_users, sc_user: tai khoan va phien dang nhap; role la customer hoac owner.
+- sc_courts: 32 san mau, lich hoat dong va lich blocks.
+- sc_bookings: don dat, trang thai, khung gio, thanh toan va danh gia.
+- sc_profiles: thong tin lien he rieng cua tai khoan khach.
+- sc_posts, sc_tickets, sc_notifs: bai viet, yeu cau ho tro/bao loi va thong bao.
+
+Thong tin lien he duoc tach khoi sc_bookings sang sc_profiles. Khi doc hoac ghi
+don, SC chi giu cac truong giao dich can thiet; trang chu san chi hien ma don,
+ten san, ngay/gio, phuong thuc, tong tien va trang thai.
+
+Dang nhap chuyen khach va chu san den trang theo role. Ca hai trang deu yeu cau
+phien hop le. Dang ky cho phep chon mot trong hai role. Du lieu localStorage va
+thanh toan chi phuc vu demo, khong thay the he thong bao mat/thanh toan that.
