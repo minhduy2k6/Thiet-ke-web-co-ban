@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="auth.js" data-guard="owner"></script>
+<title>SPORT.COURT - Chủ sân</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/chusan.css">
+</head>
+<body>
+<svg class="s1" width="0" height="0">
+  <defs>
+    <symbol id="i-home" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></symbol>
+    <symbol id="i-court" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.5a3.5 3.5 0 010 7M18 14.5c2 .8 3.5 2.6 3.5 5.5"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 1112 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 004 0"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0116 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/><path d="M19 20c0 1-2 2-5 2"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3 7a2 2 0 012-2h13v4M3 7v11a2 2 0 002 2h15a1 1 0 001-1v-9a1 1 0 00-1-1H5a2 2 0 01-2-2z"/><circle cx="16.5" cy="14.5" r="1"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4M16 17l5-5-5-5M21 12H9"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 11-3-6.7M21 4v5h-5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/></symbol>
+    <symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></symbol>
+    <symbol id="i-dl" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 2l10 5-10 5L2 7zM2 17l10 5 10-5M2 12l10 5 10-5"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9l1-5h16l1 5M3 9v11h18V9M3 9a3 3 0 006 0 3 3 0 006 0 3 3 0 006 0"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14M10 11v6M14 11v6"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></symbol>
+    <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></symbol>
+  </defs>
+</svg>
+
+<div class="app">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="brand">
+      <svg class="logo-mark" viewBox="0 0 30 24" aria-hidden="true">
+        <polygon points="9,1 29,1 24,7 4,7" fill="#1f6feb"/>
+        <polygon points="6,9 26,9 21,15 1,15" fill="#f58220"/>
+        <polygon points="6,17 20,17 15,23 1,23" fill="#1f6feb"/>
+      </svg>
+      <b>SPORT.COURT</b>
+    </div>
+    <nav class="nav" id="nav">
+      <a href="#home" data-nav="home"><svg><use href="#i-home"/></svg>Trang chủ</a>
+      <a href="#courts" data-nav="courts"><svg><use href="#i-court"/></svg>Quản lý sân</a>
+      <a href="#pricing" data-nav="pricing"><svg><use href="#i-clock"/></svg>Khung giờ &amp; giá</a>
+      <a href="#posts" data-nav="posts"><svg><use href="#i-chat"/></svg>Bài đăng</a>
+      <a href="#news" data-nav="news"><svg><use href="#i-layers"/></svg>Tin tức</a>
+      <a href="#notifs" data-nav="notifs"><svg><use href="#i-bell"/></svg>Thông báo <span class="nav-badge" id="ownerNotifBadge" hidden></span></a>
+      <hr>
+    </nav>
+    <div class="side-spacer"></div>
+    <div class="account-menu" id="ownerAccountMenu">
+      <button type="button" class="account-trigger" data-nav="settings" aria-haspopup="true" aria-expanded="false" aria-controls="ownerAccountFlyout">
+        <span class="owner-avatar" id="ownerSidebarAvatar" aria-hidden="true"><span></span></span>Tài khoản
+      </button>
+      <div class="account-flyout" id="ownerAccountFlyout" role="menu" aria-label="Tài khoản">
+        <a href="#settings" role="menuitem" data-account-page="settings">Tài khoản &amp; Bảo mật</a>
+        <a href="#support" role="menuitem" data-account-page="feedback">Phản hồi</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <div class="main">
+    <header class="topbar">
+      <button class="sidebar-toggle" id="sidebarToggle" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
+      <label class="search"><svg><use href="#i-search"/></svg><input id="gsearch" placeholder="Tìm sân..."></label>
+      <a class="link" href="index.html#intro">Xem website <svg><use href="#i-ext"/></svg></a>
+      <button class="bell" id="ownerBell" type="button" aria-label="Thông báo"><svg><use href="#i-bell"/></svg><i id="ownerBellDot" hidden></i></button>
+      <button class="s2" type="button" data-on="a3">Đăng xuất</button>
+    </header>
+
+    <main class="content">
+
+      <!-- ============ HOME ============ -->
+      <section class="view" id="view-home">
+        <h1 class="title">Trang chủ</h1>
+        <p class="subtitle" id="ownerGreeting">Cùng theo dõi hoạt động sân hôm nay.</p>
+
+        <div class="card profile">
+          <h3>Hồ sơ chủ sân</h3>
+          <p class="sub">Thông tin tài khoản quản lý SPORT.COURT</p>
+          <div class="profile-body">
+            <div class="p-ava">
+              <div class="big owner-avatar" id="ownerHomeAvatar"><span>K</span></div>
+              <div><b>Khánh</b><span class="pill green">Chủ sân</span></div>
+            </div>
+            <div class="p-info">
+              <div><small>Địa chỉ email</small><b>Chưa cập nhật</b></div>
+              <div><small>Số điện thoại</small><b>Chưa cập nhật</b></div>
+              <div><small>Vai trò hệ thống</small><b>Chủ sân</b></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card report">
+          <div class="report-head">
+            <div><h3>Báo cáo doanh thu</h3><p class="sub">Tổng quan doanh thu theo từng tháng trong năm</p></div>
+            <div class="ctrl">
+              <button class="btn primary" id="btnWithdraw" type="button"><svg><use href="#i-wallet"/></svg>Rút tiền</button>
+              <select class="sel" id="yearSel"></select>
+              <label class="date-filter">Từ <input type="date" id="fromDate"></label>
+              <label class="date-filter">Đến <input type="date" id="toDate"></label>
+            </div>
+          </div>
+          <div class="kpis">
+            <div class="kpi hl"><small>Tổng doanh thu năm</small><b id="kTotal">0 đ</b><span id="kTotalSub"></span></div>
+            <div class="kpi"><small>Trung bình mỗi tháng</small><b id="kAvg">0 đ</b><span id="kAvgSub"></span></div>
+            <div class="kpi"><small>Tháng cao nhất</small><b id="kPeak">—</b><span id="kPeakSub"></span></div>
+          </div>
+
+          <div class="chart-head">
+            <div><b>Doanh thu theo tháng</b><small>Đơn vị: triệu đồng</small></div>
+            <div class="legend"><i></i>Doanh thu</div>
+          </div>
+          <div class="chart">
+            <div class="grid" id="grid"></div>
+            <div class="bars" id="bars"></div>
+            <div class="xlabels" id="xl"></div>
+            <div class="empty" id="chartEmpty" hidden>Chưa có dữ liệu doanh thu cho năm này</div>
+          </div>
+          <div class="transactions">
+            <h3>Giao dịch đặt sân · Thông tin khách đã ẩn danh</h3>
+            <div class="table-wrap"><table class="tbl">
+              <thead><tr><th>Mã đơn</th><th>Sân</th><th>Ngày &amp; giờ chơi</th><th>Phương thức</th><th>Tổng tiền</th><th>Trạng thái</th></tr></thead>
+              <tbody id="bookingBody"></tbody>
+            </table></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ COURTS ============ -->
+      <section class="view" id="view-courts">
+        <h1 class="title s3">Quản lý sân</h1>
+        <div class="panel">
+          <div class="toolbar">
+            <button class="btn primary" data-on="a5"><svg><use href="#i-plus"/></svg>Thêm mới</button>
+            <span class="grow"></span>
+            <select class="sel" id="courtStatus"><option value="">Tất cả trạng thái</option><option value="on">Đang hoạt động</option><option value="off">Đang bảo trì</option></select>
+            <div class="sbox"><input id="courtSearch" placeholder="Tìm theo tên, chủ sân, địa chỉ..."><svg class="s4"><use href="#i-search"/></svg></div>
+            <button class="ghost" data-on="a6"><svg class="s4"><use href="#i-refresh"/></svg>Tải lại</button>
+            <span class="total">Tổng số : <b id="courtTotal">0</b></span>
+            <div class="column-settings" id="courtColumnSettings">
+              <button class="ghost column-settings-trigger" type="button" id="courtColumnToggle" aria-expanded="false" aria-controls="courtColumnPopover"><svg class="s5"><use href="#i-gear"/></svg>Cài đặt cột</button>
+              <div class="column-popover" id="courtColumnPopover" hidden>
+                <b>Hiển thị cột</b>
+                <div id="courtColumnChoices"></div>
+                <button class="btn" type="button" id="courtColumnDefault">Mặc định</button>
+              </div>
+            </div>
+          </div>
+          <div class="table-wrap" id="courtTableWrap"><table class="tbl">
+            <thead><tr><th class="s6" data-col="number">TT</th><th class="s7" data-col="image">Ảnh</th><th data-col="name">Tên sân</th><th data-col="type">Loại sân</th><th data-col="size">Kích thước</th><th data-col="capacity">Số người</th><th data-col="count">Số sân con</th><th data-col="price">Giá hiển thị</th><th data-col="owner">Tên chủ sân</th><th data-col="status">Trạng thái</th><th data-col="address">Địa chỉ</th><th class="s8" data-col="actions">Thao tác</th></tr></thead>
+            <tbody id="courtBody"></tbody>
+          </table></div>
+        </div>
+      </section>
+
+      <!-- ============ WITHDRAW ============ -->
+      <section class="view" id="view-withdraw">
+        <div class="crumb"><a href="#home"><svg class="s11"><use href="#i-left"/></svg>Trang chủ</a> / <b>Rút tiền</b></div>
+        <h1 class="title">Rút tiền</h1>
+        <p class="subtitle">Rút doanh thu đang giữ trên hệ thống về tài khoản thụ hưởng.</p>
+        <div class="w-wrap">
+          <div class="w-balance">
+            <small>Tổng số tiền trên hệ thống chưa được rút</small>
+            <b id="wBalance">0 đ</b>
+          </div>
+          <div class="w-ok" id="wOk" hidden></div>
+          <form class="w-form" id="wForm" novalidate>
+            <div class="fld">
+              <label for="wAmount">Số tiền muốn rút (đ)</label>
+              <input id="wAmount" inputmode="numeric" autocomplete="off" placeholder="Nhập số tiền muốn rút">
+              <div class="hint"><span id="wMax"></span><a id="wAll">Rút toàn bộ</a></div>
+              <span class="err" id="eAmount"></span>
+            </div>
+            <div class="fld">
+              <label for="wBank">Tên ngân hàng</label>
+              <input id="wBank" list="bankList" autocomplete="off" placeholder="Chọn hoặc nhập tên ngân hàng">
+              <datalist id="bankList">
+                <option value="Vietcombank (VCB)"><option value="VietinBank (CTG)"><option value="BIDV">
+                <option value="Agribank"><option value="Techcombank (TCB)"><option value="MB Bank (MBB)">
+                <option value="ACB"><option value="VPBank"><option value="TPBank"><option value="Sacombank (STB)">
+                <option value="HDBank"><option value="VIB"><option value="SHB"><option value="OCB">
+                <option value="MSB"><option value="SeABank"><option value="Eximbank (EIB)"><option value="LPBank">
+                <option value="Nam A Bank"><option value="Bac A Bank"><option value="ABBank"><option value="Cake by VPBank">
+              </datalist>
+              <span class="err" id="eBank"></span>
+            </div>
+            <div class="fld">
+              <label for="wAcc">Số tài khoản thụ hưởng</label>
+              <input id="wAcc" inputmode="numeric" autocomplete="off" placeholder="Nhập số tài khoản thụ hưởng">
+              <span class="err" id="eAcc"></span>
+            </div>
+            <div class="fld">
+              <label for="wName">Tên tài khoản thụ hưởng</label>
+              <input id="wName" autocomplete="off" placeholder="Nhập tên tài khoản thụ hưởng">
+              <span class="err" id="eName"></span>
+            </div>
+            <div class="btns">
+              <button class="btn" type="button" data-on="a12">Hủy</button>
+              <button class="btn primary" type="submit">Xác nhận rút</button>
+            </div>
+          </form>
+          <div class="withdraw-history">
+            <h2>Lịch sử yêu cầu rút</h2>
+            <div class="table-wrap"><table class="tbl"><thead><tr><th>Thời gian</th><th>Ngân hàng</th><th>Số tài khoản</th><th>Số tiền</th><th>Trạng thái</th></tr></thead><tbody id="withdrawalHistory"></tbody></table></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SETTINGS ============ -->
+      <section class="view" id="view-settings">
+        <div class="set-head">
+          <div><h1 class="title">Tài khoản &amp; Bảo mật</h1><p class="subtitle">Quản lý thông tin cá nhân và bảo vệ tài khoản chủ sân.</p></div>
+        </div>
+        <div class="owner-account-panel">
+          <form class="owner-form owner-account-form" id="ownerProfileForm">
+            <section class="account-form-section">
+              <h2>Thông tin cá nhân</h2><p class="account-card-intro">Quản lý thông tin hồ sơ của bạn.</p>
+              <div class="account-info-list">
+                <div class="account-info-row account-avatar-row">
+                  <span class="account-row-icon"><svg><use href="#i-edit"/></svg></span>
+                  <div class="account-row-body"><label>Ảnh hồ sơ</label><div class="avatar-controls"><label class="btn" for="ownerAvatarFile">Tải ảnh lên</label><input id="ownerAvatarFile" type="file" accept="image/*" hidden><button class="btn" id="ownerAvatarRemove" type="button">Gỡ ảnh</button><small>JPEG tối đa 256 × 256 px</small></div></div>
+                  <div class="owner-avatar avatar-preview" id="ownerAvatarPreview"><span></span></div>
+                </div>
+                <div class="account-info-row">
+                  <span class="account-row-icon"><svg><use href="#i-users"/></svg></span>
+                  <div class="account-row-body"><label for="ownerName">Họ tên</label><input id="ownerName" required></div>
+                </div>
+                <div class="account-info-row">
+                  <span class="account-row-icon"><svg><use href="#i-mail"/></svg></span>
+                  <div class="account-row-body"><label for="ownerEmail">Email</label><input id="ownerEmail" type="email" required></div>
+                </div>
+                <div class="account-info-row">
+                  <span class="account-row-icon"><svg><use href="#i-phone"/></svg></span>
+                  <div class="account-row-body"><label for="ownerPhone">Số điện thoại</label><input id="ownerPhone" type="tel" required></div>
+                </div>
+              </div>
+              <p class="err" id="ownerProfileError"></p>
+              <button class="btn primary" id="ownerProfileSubmit" type="submit" name="accountAction" value="profile">Lưu thông tin</button>
+            </section>
+            <section class="account-form-section account-security-section">
+              <h2>Bảo mật</h2><p class="account-card-intro">Đổi mật khẩu để bảo vệ tài khoản.</p>
+              <p class="owner-note">Tài khoản demo không hỗ trợ đổi mật khẩu.</p>
+              <div class="account-info-list">
+                <div class="account-info-row">
+                  <span class="account-row-icon"><svg><use href="#i-gear"/></svg></span>
+                  <div class="account-row-body"><label for="ownerOldPassword">Mật khẩu hiện tại</label><input id="ownerOldPassword" type="password" autocomplete="current-password"></div>
+                </div>
+                <div class="account-info-row">
+                  <span class="account-row-icon"><svg><use href="#i-gear"/></svg></span>
+                  <div class="account-row-body"><label for="ownerNewPassword">Mật khẩu mới</label><input id="ownerNewPassword" type="password" autocomplete="new-password"></div>
+                </div>
+                <div class="account-info-row">
+                  <span class="account-row-icon"><svg><use href="#i-gear"/></svg></span>
+                  <div class="account-row-body"><label for="ownerConfirmPassword">Nhập lại mật khẩu mới</label><input id="ownerConfirmPassword" type="password" autocomplete="new-password"></div>
+                </div>
+              </div>
+              <p class="err" id="ownerPasswordError"></p>
+              <button class="btn primary" id="ownerPasswordSubmit" type="submit" name="accountAction" value="password" formnovalidate>Đổi mật khẩu</button>
+            </section>
+          </form>
+        </div>
+      </section>
+
+      <!-- ============ FEEDBACK / SUPPORT ============ -->
+      <section class="view" id="view-feedback">
+        <div class="set-head">
+          <div><h1 class="title">Trung tâm hỗ trợ chủ sân</h1><p class="subtitle">Tìm câu trả lời hoặc gửi yêu cầu đến đội ngũ phụ trách.</p></div>
+        </div>
+        <section class="support-hero">
+          <span class="support-eyebrow">TRUNG TÂM HỖ TRỢ</span><h2>Chúng tôi có thể hỗ trợ gì cho bạn?</h2>
+          <p>Tìm câu trả lời nhanh hoặc gửi yêu cầu để đội ngũ phụ trách xem xét.</p>
+          <input id="ownerFaqSearch" type="search" placeholder="Tìm câu hỏi, ví dụ: đổi giá hoặc lịch sân..." aria-label="Tìm câu hỏi thường gặp">
+          <div class="support-channels"><span>⏱ Giờ hỗ trợ: theo lịch làm việc của hệ thống (minh họa)</span><span>Kênh liên hệ trực tiếp chưa được cấu hình (minh họa)</span></div>
+        </section>
+        <div class="owner-faq" id="ownerFaq">
+          <h3>Câu hỏi thường gặp</h3>
+          <details><summary>Quản lý lịch sân ở đâu?</summary><p>Mở mục Quản lý sân và chọn thao tác chặn lịch để khóa giờ bảo trì hoặc sự kiện.</p></details>
+          <details><summary>Làm sao đổi giá theo từng khung giờ?</summary><p>Vào Khung giờ &amp; giá → Bảng giá, cập nhật giá ngày thường, cuối tuần hoặc ngày lễ rồi lưu thay đổi.</p></details>
+          <details><summary>Có thể sao chép cấu hình sang sân khác không?</summary><p>Dùng Sao chép sang sân khác, chọn nội dung và sân nhận cấu hình trước khi áp dụng.</p></details>
+          <details><summary>Làm sao đăng tin cho khách?</summary><p>Mở mục Bài đăng, tạo bài mới và chọn loại bài phù hợp trước khi lưu.</p></details>
+          <details><summary>Vì sao doanh thu chưa hiển thị?</summary><p>Doanh thu được tính từ các đơn đã xác nhận thuộc những sân bạn quản lý và khoảng ngày đang chọn.</p></details>
+        </div>
+        <div class="owner-tabs" id="ownerFeedbackTabs"><button class="active" type="button" data-feedback-tab="support">Biên bản hỗ trợ</button><button type="button" data-feedback-tab="bug">Biên bản báo lỗi</button></div>
+        <div class="ticket-history-controls"><h3>Lịch sử biên bản</h3><select class="sel" id="ownerTicketStatusFilter" aria-label="Lọc trạng thái"><option value="">Tất cả trạng thái</option><option value="new">Chờ xử lý</option><option value="processing">Đang xử lý</option><option value="done">Đã giải quyết</option></select></div>
+        <div class="owner-feedback-pane" data-feedback-pane="bug">
+          <form class="owner-form ticket-form" id="ownerBugForm"><h3>Gửi biên bản báo lỗi</h3><label for="ownerBugCourt">Sân liên quan</label><select id="ownerBugCourt"></select><label for="ownerBugCategory">Phân loại vấn đề</label><select id="ownerBugCategory"><option>Lỗi hiển thị</option><option>Đặt sân</option><option>Thanh toán</option><option>Khác</option></select><label for="ownerBugPriority">Mức độ ưu tiên</label><select id="ownerBugPriority"><option value="normal">Bình thường</option><option value="high">Cao</option><option value="urgent">Khẩn cấp</option></select><label for="ownerBugTitle">Tiêu đề lỗi</label><input id="ownerBugTitle" required><label for="ownerBugContent">Mô tả lỗi</label><textarea id="ownerBugContent" rows="4" required></textarea><button class="btn primary">Gửi báo lỗi</button></form>
+          <div id="ownerBugList" class="owner-list"></div>
+        </div>
+        <div class="owner-feedback-pane" data-feedback-pane="support" hidden>
+          <form class="owner-form ticket-form" id="ownerSupportForm"><h3>Gửi biên bản hỗ trợ</h3><label for="ownerSupportCourt">Sân liên quan</label><select id="ownerSupportCourt"></select><label for="ownerSupportCategory">Phân loại vấn đề</label><select id="ownerSupportCategory"><option>Quản lý sân</option><option>Khung giờ &amp; giá</option><option>Bài đăng</option><option>Tài khoản</option><option>Khác</option></select><label for="ownerSupportPriority">Mức độ ưu tiên</label><select id="ownerSupportPriority"><option value="normal">Bình thường</option><option value="high">Cao</option><option value="urgent">Khẩn cấp</option></select><label for="ownerSupportTitle">Tiêu đề yêu cầu</label><input id="ownerSupportTitle" required><label for="ownerSupportContent">Nội dung chi tiết</label><textarea id="ownerSupportContent" rows="4" required></textarea><button class="btn primary">Gửi yêu cầu</button></form>
+          <div id="ownerSupportList" class="owner-list"></div>
+        </div>
+      </section>
+
+      <!-- ============ PRICING ============ -->
+      <section class="view" id="view-pricing">
+        <div class="set-head">
+          <div><h1 class="title">Quản lý khung giờ và giá</h1><p class="subtitle">Cấu hình giờ hoạt động, bảng giá và quy tắc đặt cho từng sân.</p></div>
+          <div class="btns"><button class="btn" id="prCopy"><svg><use href="#i-copy"/></svg>Sao chép sang sân khác</button><button class="btn" id="prReset"><svg><use href="#i-refresh"/></svg>Khôi phục</button><button class="btn primary" id="prSave">Lưu thay đổi</button></div>
+        </div>
+        <label class="price-sync"><input type="checkbox" id="prUpdatePublicPrice" checked> Cập nhật giá hiển thị sang trang khách</label>
+        <div class="pr-bar"><select class="sel s20" id="prCourt"></select><span id="prStatus"></span><span id="prDirty"></span></div>
+        <div class="alert" id="prWarn" hidden></div>
+        <div class="card sum" id="prSum"></div>
+        <div class="tabs" id="prTabs">
+          <button class="active" data-pt="pp-h">Khung giờ hoạt động</button><button data-pt="pp-p">Bảng giá</button><button data-pt="pp-l">Ngày lễ</button><button data-pt="pp-r">Quy tắc đặt sân</button>
+        </div>
+        <div class="d-grid">
+          <div class="stack">
+            <div class="tabpane active" id="pp-h"><div class="box">
+              <h5>Giờ mở cửa theo ngày <span class="btns"><button class="btn" data-ap="wk">Áp dụng giờ Thứ 2 cho T2–T6</button><button class="btn" data-ap="all">Cho cả tuần</button></span></h5>
+              <div class="s14"><table class="tbl pr"><thead><tr><th>Thứ</th><th>Hoạt động</th><th>Mở cửa</th><th>Đóng cửa</th><th>Nghỉ giữa ca từ</th><th>Đến</th><th>Tổng giờ</th></tr></thead><tbody id="prHours"></tbody></table></div>
+              <p class="note s21">Để trống giờ nghỉ giữa ca nếu sân mở liên tục. Ngày tắt "Hoạt động" sẽ không nhận đặt.</p>
+            </div></div>
+            <div class="tabpane" id="pp-p"><div class="box">
+              <h5>Khung giá theo giờ <span class="btns s22"><input class="cin s23" id="prPct" type="number" placeholder="±%"><button class="btn" id="prPctBtn">Tăng/giảm giá</button><button class="btn primary" id="prAddSlot"><svg><use href="#i-plus"/></svg>Thêm khung giá</button></span></h5>
+              <div class="price-summary" id="prPriceSummary" hidden></div>
+              <div class="s14"><table class="tbl pr"><thead><tr><th class="s6">TT</th><th>Tên khung</th><th>Loại</th><th>Từ</th><th>Đến</th><th>Ngày thường</th><th>Cuối tuần</th><th>Ngày lễ</th><th class="s24"></th></tr></thead><tbody id="prSlots"></tbody></table></div>
+              <p class="note s21">Đơn vị giá: đ / giờ. Cuối tuần gồm Thứ 7 và Chủ nhật; ngày lễ cấu hình ở tab "Ngày lễ".</p>
+              <div class="s25"><div class="tl" id="prTl"></div><div class="tl-x" id="prTx"></div></div>
+              <div class="lg"><span><i class="k-low"></i>Giờ thấp điểm</span><span><i class="k-normal"></i>Giờ thường</span><span><i class="k-peak"></i>Giờ vàng</span></div>
+            </div></div>
+            <div class="tabpane" id="pp-l"><div class="box">
+              <h5>Ngày lễ và ngày đặc biệt <button class="btn primary" id="prAddHol"><svg><use href="#i-plus"/></svg>Thêm ngày lễ</button></h5>
+              <div class="s14"><table class="tbl pr"><thead><tr><th class="s6">TT</th><th>Tên ngày lễ</th><th>Từ ngày</th><th>Đến ngày</th><th>Lặp hàng năm</th><th>Áp dụng</th><th class="s24"></th></tr></thead><tbody id="prHols"></tbody></table></div>
+              <p class="note s21">Ngày lễ âm lịch (Tết, Giỗ Tổ) đổi theo năm nên không bật "Lặp hàng năm". Ngày Tết trong dữ liệu mẫu chỉ là ước tính, hãy cập nhật theo thông báo chính thức.</p>
+            </div></div>
+            <div class="tabpane" id="pp-r"><div class="stack">
+              <div class="box"><h5>Quy tắc đặt sân</h5><div id="prRules"></div></div>
+              <div class="box"><h5>Mốc giờ và thời lượng hợp lệ</h5>
+                <small class="s16">Mốc giờ bắt đầu (theo giờ Thứ 2)</small><div class="chips" id="rStarts"></div>
+                <small class="s16">Thời lượng khách có thể chọn</small><div class="chips" id="rDurs"></div>
+              </div>
+            </div></div>
+          </div>
+          <div class="stack"><div class="box">
+            <h5>Tính thử giá</h5>
+            <div class="fld"><label>Ngày đặt</label><input type="date" id="pvDate"></div>
+            <div class="f2"><div class="fld"><label>Giờ bắt đầu</label><select class="sel" id="pvStart"></select></div><div class="fld"><label>Thời lượng</label><select class="sel" id="pvDur"></select></div></div>
+            <div id="pvOut"></div>
+          </div></div>
+        </div>
+      </section>
+
+      <section class="view" id="view-posts">
+        <div class="set-head"><div><h1 class="title">Quản lý bài đăng</h1><p class="subtitle">Bài viết của bạn được chia sẻ với khách hàng.</p></div><button class="btn primary" id="ownerPostCreate" type="button">Tạo bài đăng</button></div>
+        <div class="owner-post-controls">
+          <div class="owner-filter-row"><input id="ownerPostSearch" type="search" placeholder="Tìm tiêu đề, nội dung..."><select class="sel" id="ownerPostKindFilter"><option value="">Tất cả</option><option value="news">Tin tức</option><option value="community">Cộng đồng</option></select></div>
+        </div>
+        <div id="ownerPosts" class="owner-list"></div>
+        <div id="ownerPostsPager" class="owner-pager" aria-label="Phân trang bài đăng"></div>
+      </section>
+      <section class="view" id="view-news">
+        <div class="set-head"><div><h1 class="title">Tin tức SPORT.COURT</h1><p class="subtitle">Tổng hợp bài viết từ hệ thống, cộng đồng và tin tức mới nhất.</p></div></div>
+        <div class="owner-filter-row"><input id="ownerNewsSearch" type="search" placeholder="Tìm tin tức, cộng đồng, tác giả..."><select class="sel" id="ownerNewsSource"><option value="">Tất cả</option><option value="system">Hệ thống</option><option value="owner">Chủ sân</option><option value="community">Cộng đồng</option><option value="news">Tin tức</option></select></div>
+        <div id="ownerNews" class="owner-hero-list"></div>
+        <div id="ownerNewsPager" class="owner-pager" aria-label="Phân trang tin tức"></div>
+      </section>
+      <section class="view" id="view-notifs">
+        <div class="set-head"><div><h1 class="title">Trung tâm thông báo</h1><p class="subtitle">Thông báo dành cho chủ sân và thông báo chung.</p></div><button class="btn" id="ownerMarkRead" type="button">Đánh dấu đã đọc</button></div>
+        <div class="owner-tabs" id="ownerNotifFilters"><button class="active" type="button" data-notif-filter="all">Tất cả</button><button type="button" data-notif-filter="unread">Chưa đọc</button></div>
+        <div id="ownerNotifs" class="owner-hero-list"></div>
+        <div id="ownerNotifsPager" class="owner-pager" aria-label="Phân trang thông báo"></div>
+      </section>
+
+    </main>
+  </div>
+</div>
+<div class="modal copy-modal" id="cpModal" aria-hidden="true"><div class="mbox copy-modal-box" role="dialog" aria-modal="true" aria-labelledby="cpTitle">
+  <header class="copy-modal-header"><div><h4 id="cpTitle">Sao chép cấu hình sang sân khác</h4><p class="subtitle">Chọn phần cấu hình và sân nhận. Dữ liệu hiện tại sẽ được áp dụng.</p></div><button class="copy-close" id="cpClose" type="button" aria-label="Đóng">×</button></header>
+  <div class="copy-modal-body"><b>Nội dung</b><div id="cpSecs"><label class="ck"><input type="checkbox" value="h" checked>Khung giờ hoạt động</label><label class="ck"><input type="checkbox" value="s" checked>Bảng giá</label><label class="ck"><input type="checkbox" value="v" checked>Ngày lễ</label><label class="ck"><input type="checkbox" value="r" checked>Quy tắc đặt sân</label></div>
+    <div class="copy-courts-head"><b>Sân nhận cấu hình</b><button class="btn" id="cpSelectAll" type="button">Chọn tất cả</button><button class="btn" id="cpSelectNone" type="button">Bỏ chọn tất cả</button></div><div id="cpCourts"></div>
+  </div>
+  <footer class="copy-modal-footer"><button class="btn" id="cpCancel" type="button">Hủy</button><button class="btn primary" id="cpOk" type="button">Áp dụng sao chép</button></footer>
+</div></div>
+<div class="modal" id="courtModal"><div class="mbox wide">
+  <h4 id="cmTitle">Thêm sân mới</h4>
+  <p class="subtitle s26">Thông tin hiển thị với khách khi đặt sân.</p>
+  <div class="f2">
+    <div class="fld"><label>Tên sân *</label><input id="cmName"><span class="err" id="cmErr"></span></div>
+    <div class="fld"><label>Loại sân</label><select class="sel" id="cmType"></select></div>
+    <div class="fld"><label for="cmCapacity">Số người / sân</label><input id="cmCapacity" list="courtCapacitySuggestions" placeholder="VD: 4 người (Đôi)"><datalist id="courtCapacitySuggestions"></datalist></div>
+    <div class="fld"><label>Tên chủ sân</label><input id="cmOwner"></div>
+    <div class="fld"><label>Trạng thái</label><select class="sel" id="cmStatus"><option value="on">Đang hoạt động</option><option value="off">Đang bảo trì</option></select></div>
+    <div class="fld"><label>Chiều dài (m)</label><input id="cmLen" inputmode="decimal" placeholder="VD: 13,4"></div>
+    <div class="fld"><label>Chiều rộng (m)</label><input id="cmWid" inputmode="decimal" placeholder="VD: 6,1"></div>
+  </div>
+  <div class="fld"><label>Địa chỉ</label><input id="cmAddr"></div>
+  <div class="fld"><label>Mô tả</label><textarea id="cmDesc" rows="3"></textarea></div>
+  <div class="fld"><label>Hình ảnh (tối đa 4)</label><input type="file" id="cmFile" accept="image/*" multiple><div class="imgs" id="cmImgs"></div></div>
+  <div class="btns s29"><button class="btn" id="cmCancel">Hủy</button><button class="btn primary" id="cmOk">Lưu</button></div>
+</div></div>
+
+<div class="modal" id="blockModal"><div class="mbox wide">
+  <h4 id="bkTitle">Chặn lịch</h4>
+  <p class="subtitle s26">Khách không thể đặt sân trong các khoảng thời gian bị chặn.</p>
+  <div class="s14"><table class="tbl pr"><thead><tr><th>Lý do</th><th>Thời gian</th><th>Ghi chú</th><th class="s24"></th></tr></thead><tbody id="bkBody"></tbody></table></div>
+  <b class="s30">Thêm lịch chặn</b>
+  <div class="f2">
+    <div class="fld"><label>Lý do</label><select class="sel" id="bkReason"><option value="maint">Bảo trì</option><option value="event">Sự kiện</option><option value="other">Khác</option></select></div>
+    <div class="fld"><label>Ghi chú</label><input id="bkNote" placeholder="VD: Thay sàn, giải nội bộ..."></div>
+    <div class="fld"><label>Từ ngày</label><input type="date" id="bkFrom"></div>
+    <div class="fld"><label>Đến ngày</label><input type="date" id="bkTo"></div>
+    <div class="fld"><label>Từ giờ</label><input type="time" id="bkFT" value="08:00"></div>
+    <div class="fld"><label>Đến giờ</label><input type="time" id="bkTT" value="12:00"></div>
+  </div>
+  <div class="toggle">Chặn cả ngày <label class="sw"><input type="checkbox" id="bkAll" checked><i></i></label></div>
+  <div class="btns s31"><button class="btn" id="bkClose">Đóng</button><button class="btn primary" id="bkAdd"><svg><use href="#i-plus"/></svg>Thêm lịch chặn</button></div>
+</div></div>
+<div class="modal" id="cfModal"><div class="mbox">
+  <h4 id="cfTitle">Xác nhận</h4>
+  <p class="subtitle s9" id="cfMsg"></p>
+  <div class="btns s29"><button class="btn" id="cfNo">Hủy</button><button class="btn primary" id="cfYes">Đồng ý</button></div>
+</div></div>
+<div class="modal" id="ownerPostModal"><div class="mbox">
+  <h4 id="ownerPostModalTitle">Tạo bài đăng</h4>
+  <label for="ownerPostKind">Loại bài</label><select class="sel" id="ownerPostKind"><option value="news">Tin tức</option><option value="community">Cộng đồng</option></select>
+  <label for="ownerPostTitle">Tiêu đề</label><input id="ownerPostTitle">
+  <label for="ownerPostContent">Nội dung</label><textarea id="ownerPostContent" rows="5"></textarea><p class="err" id="ownerPostError"></p>
+  <label for="ownerPostImageFile">Ảnh minh họa (không bắt buộc)</label><input type="file" id="ownerPostImageFile" accept="image/*"><div class="post-image-editor" id="ownerPostImageEditor" hidden><img id="ownerPostImagePreview" alt="Ảnh minh họa bài đăng"><button class="btn" id="ownerPostImageRemove" type="button">Gỡ ảnh</button></div>
+  <div class="btns"><button class="btn" id="ownerPostCancel" type="button">Hủy</button><button class="btn primary" id="ownerPostSave" type="button">Lưu</button></div>
+</div></div>
+<div class="modal" id="ownerPostReader"><div class="mbox"><h4 id="ownerReaderTitle"></h4><p class="subtitle" id="ownerReaderMeta"></p><img id="ownerReaderImage" class="post-reader-image" alt="Ảnh minh họa bài đăng" hidden><div id="ownerReaderContent"></div><div class="btns"><button class="btn" id="ownerReaderClose" type="button">Đóng</button></div></div></div>
+<div class="toast" id="toast"></div>
+
+<script src="js/chusan.js"></script>
+</body>
+</html>

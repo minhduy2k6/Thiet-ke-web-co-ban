@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="js/auth.js" data-guard="admin"></script>
+<title>SPORT.COURT - Quản trị (UX Redesigned)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<svg class="s1" width="0" height="0">
+  <defs>
+    <symbol id="i-home" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></symbol>
+    <symbol id="i-court" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.5a3.5 3.5 0 010 7M18 14.5c2 .8 3.5 2.6 3.5 5.5"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 1112 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 004 0"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3 7a2 2 0 012-2h13v4M3 7v11a2 2 0 002 2h15a1 1 0 001-1v-9a1 1 0 00-1-1H5a2 2 0 01-2-2z"/><circle cx="16.5" cy="14.5" r="1"/></symbol>
+    <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3.5"/><path d="M12 8V4.5M12 4.5h.01M2.5 13v3M21.5 13v3M9 13.5v1.5M15 13.5v1.5M9.5 17.5h5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 11-3-6.7M21 4v5h-5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/></symbol>
+    <symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></symbol>
+    <symbol id="i-dl" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9l1-5h16l1 5M3 9v11h18V9M3 9a3 3 0 006 0 3 3 0 006 0 3 3 0 006 0"/></symbol>
+  </defs>
+</svg>
+
+<div class="app">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="brand">
+      <svg class="logo-mark" viewBox="0 0 30 24" aria-hidden="true">
+        <polygon points="9,1 29,1 24,7 4,7" fill="#1d4ed8"/>
+        <polygon points="6,9 26,9 21,15 1,15" fill="#92400e"/>
+        <polygon points="6,17 20,17 15,23 1,23" fill="#1d4ed8"/>
+      </svg>
+      <b>SPORT.COURT</b>
+    </div>
+    <nav class="nav" id="nav" aria-label="Điều hướng chính">
+      <a href="#home" data-nav="home"><svg><use href="#i-home"/></svg>Trang chủ</a>
+      <a href="#courts" data-nav="courts"><svg><use href="#i-court"/></svg>Quản lý sân</a>
+      <a href="#owners" data-nav="owners"><svg><use href="#i-users"/></svg>Khách hàng</a>
+      <hr>
+      <a href="#settings" data-nav="settings"><svg><use href="#i-gear"/></svg>Cài đặt hệ thống</a>
+    </nav>
+    <div class="side-spacer"></div>
+    <div class="support">
+      <svg class="bot"><use href="#i-bot"/></svg>
+      <b>Cần hỗ trợ vận hành?</b>
+      <p>Đội ngũ SPORT.COURT luôn sẵn sàng hỗ trợ bạn.</p>
+      <a href="#" data-on="a1">Trung tâm hỗ trợ <svg><use href="#i-ext"/></svg></a>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <div class="main">
+    <header class="topbar">
+      <label class="search" title="Tìm kiếm nhanh sân hoặc chủ sân">
+        <svg><use href="#i-search"/></svg>
+        <input id="gsearch" placeholder="Tìm nhanh tên sân, chủ sân, mã...">
+      </label>
+      <a class="link" href="#" data-on="a2">Xem website <svg><use href="#i-ext"/></svg></a>
+      <span class="bell" data-on="a3" title="Thông báo"><svg><use href="#i-bell"/></svg><i></i></span>
+      <button class="s2" type="button" data-on="a4">Đăng xuất</button>
+    </header>
+
+    <main class="content">
+
+      <!-- ============ HOME ============ -->
+      <section class="view" id="view-home">
+        <h1 class="title">Trang chủ</h1>
+        <p class="subtitle">Xin chào Khánh, cùng theo dõi doanh thu và tình trạng vận hành hệ thống hôm nay.</p>
+
+        <div class="card profile">
+          <h3>Hồ sơ quản trị viên</h3>
+          <p class="sub">Thông tin tài khoản quản lý SPORT.COURT</p>
+          <div class="profile-body">
+            <div class="p-ava">
+              <div class="big">K</div>
+              <div><b>Khánh</b><span class="pill green">● Quản trị viên</span></div>
+            </div>
+            <div class="p-info">
+              <div><small>Địa chỉ email</small><b>khanh@sportcourt.vn</b></div>
+              <div><small>Số điện thoại</small><b>0909 123 456</b></div>
+              <div><small>Vai trò hệ thống</small><b>Quản trị viên</b></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card report">
+          <div class="report-head">
+            <div><h3>Báo cáo doanh thu</h3><p class="sub">Tổng quan doanh thu theo từng tháng trong năm</p></div>
+            <div class="ctrl">
+              <button class="btn primary" id="btnWithdraw" type="button"><svg><use href="#i-wallet"/></svg>Rút tiền</button>
+              <select class="sel" id="yearSel" aria-label="Chọn năm báo cáo"></select>
+            </div>
+          </div>
+          <div class="kpis">
+            <div class="kpi hl"><small>Tổng doanh thu năm</small><b id="kTotal">0 đ</b><span id="kTotalSub"></span></div>
+            <div class="kpi"><small>Trung bình mỗi tháng</small><b id="kAvg">0 đ</b><span id="kAvgSub"></span></div>
+            <div class="kpi"><small>Tháng cao nhất</small><b id="kPeak">—</b><span id="kPeakSub"></span></div>
+          </div>
+
+          <div class="chart-head">
+            <div><b>Doanh thu theo tháng</b><small>Đơn vị: triệu đồng</small></div>
+            <div class="legend"><i></i>Doanh thu</div>
+          </div>
+          <div class="chart">
+            <div class="grid" id="grid"></div>
+            <div class="bars" id="bars"></div>
+            <div class="xlabels" id="xl"></div>
+            <div class="empty" id="chartEmpty" hidden>Chưa có dữ liệu doanh thu cho năm này</div>
+          </div>
+          <p class="note">Số liệu minh họa cho bố cục báo cáo, chưa phản ánh doanh thu thực tế.</p>
+        </div>
+      </section>
+
+      <!-- ============ COURTS ============ -->
+      <section class="view" id="view-courts">
+        <h1 class="title">Quản lý sân</h1>
+        <p class="subtitle">Danh sách sân thể thao đang đăng ký trên hệ thống.</p>
+        <div class="panel">
+          <div class="toolbar">
+            <button class="btn primary" data-on="a5"><svg><use href="#i-plus"/></svg>Thêm sân mới</button>
+            <span class="grow"></span>
+            <div class="sbox">
+              <svg class="s3"><use href="#i-search"/></svg>
+              <input id="courtSearch" placeholder="Tìm theo tên sân, chủ sân, địa chỉ...">
+            </div>
+            <button class="btn" data-on="a6"><svg><use href="#i-refresh"/></svg>Tải lại</button>
+            <span class="total">Tổng số: <b id="courtTotal">0</b></span>
+          </div>
+          <table class="tbl">
+            <thead>
+              <tr>
+                <th class="num s4">TT</th>
+                <th>Tên sân</th>
+                <th class="c">Chủ sân</th>
+                <th class="c">Trạng thái</th>
+                <th>Địa chỉ</th>
+                <th class="c s5">Thao tác</th>
+              </tr>
+            </thead>
+            <tbody id="courtBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ============ OWNERS LIST ============ -->
+      <section class="view" id="view-owners">
+        <h1 class="title">Danh sách chủ sân</h1>
+        <p class="subtitle">Theo dõi gói thuê, hạn sử dụng và trạng thái thanh toán của chủ sân.</p>
+        <div class="filters">
+          <select class="sel" id="ownerStatus" aria-label="Lọc theo trạng thái">
+            <option value="all">Tất cả trạng thái</option>
+            <option value="on">● Đang hoạt động</option>
+            <option value="off">✕ Ngừng hoạt động</option>
+          </select>
+          <span class="grow"></span>
+          <span class="count" id="ownerCount">6 chủ sân hiển thị</span>
+          <button class="btn" data-on="a7"><svg><use href="#i-dl"/></svg>Xuất Excel</button>
+        </div>
+        <div class="cards" id="ownerCards"></div>
+        <div class="card hist">
+          <h4>Lịch sử thuê gói</h4>
+          <table>
+            <thead><tr><th>Ngày ghi nhận</th><th>Chủ sân</th><th>Gói / chu kỳ</th><th>Thời hạn sử dụng</th><th>Phí thuê</th><th>Thanh toán</th></tr></thead>
+            <tbody id="histBody"></tbody>
+          </table>
+          <p class="nt">Kỳ hạn chưa thanh toán chưa được kích hoạt. Ngày hết hạn trên thẻ là kỳ đã thanh toán gần nhất.</p>
+        </div>
+      </section>
+
+      <!-- ============ OWNER DETAIL ============ -->
+      <section class="view" id="view-detail">
+        <div class="crumb"><a href="#owners"><svg class="s6"><use href="#i-left"/></svg>Danh sách chủ sân</a> / <b>Chi tiết chủ sân</b></div>
+        <div class="d-head">
+          <div class="d-ava">HL</div>
+          <div>
+            <h2>Hoàng Thị Lan</h2><span class="code"># CS001089</span>
+            <div class="ct"><span><svg><use href="#i-phone"/></svg>0907 654 321</span><span><svg><use href="#i-mail"/></svg>lan.hoang@lananh.vn</span></div>
+          </div>
+          <div class="acts">
+            <button class="btn" data-on="a8"><svg><use href="#i-edit"/></svg>Chỉnh sửa</button>
+            <button class="btn" data-on="a9"><svg><use href="#i-bell"/></svg>Nhắc gia hạn</button>
+            <button class="btn primary" data-on="a10"><svg><use href="#i-refresh"/></svg>Gia hạn gói</button>
+          </div>
+        </div>
+        <div class="statusrow">
+          <span>Sử dụng ứng dụng: <span class="pill green">● Đang hoạt động</span></span>
+          <span>Thanh toán kỳ tới: <span class="pill amber">▲ Chờ thanh toán</span></span>
+        </div>
+
+        <div class="card sum">
+          <div><small><svg><use href="#i-store"/></svg>Cơ sở</small><b>01</b><span>Đang hoạt động</span></div>
+          <div><small><svg><use href="#i-court"/></svg>Tổng số sân</small><b>12</b><span>Môn Pickleball</span></div>
+          <div><small><svg><use href="#i-box"/></svg>Gói hiện tại</small><b>Starter</b><span>Chu kỳ 1 tháng</span></div>
+          <div><small><svg><use href="#i-cal"/></svg>Hết hạn kỳ hiện tại</small><b>22/11/2026</b><span>Còn 22 ngày sử dụng</span></div>
+          <div><small><svg><use href="#i-dollar"/></svg>Còn phải thu</small><b>249.000 đ</b><span>Kỳ tới · Chưa thanh toán</span></div>
+        </div>
+
+        <div class="alert">
+          <div class="ic"><svg><use href="#i-clock"/></svg></div>
+          <div><b>Cần xử lý · Theo dõi thanh toán gia hạn 249.000 đ</b><span>Kỳ 23/11 – 22/12/2026 chưa kích hoạt. Gửi lại thông tin thanh toán theo lịch hẹn 02/11/2026.</span></div>
+          <a href="#" data-on="a11">Xem giao dịch →</a>
+        </div>
+
+        <div class="tabs" id="dtabs">
+          <button class="active" data-tab="t1">Tổng quan</button>
+          <button data-tab="t2">Cơ sở &amp; sân</button>
+          <button data-tab="t3">Gói thuê &amp; thanh toán</button>
+          <button data-tab="t4">Lịch sử chăm sóc</button>
+        </div>
+
+        <div class="d-grid">
+          <div class="stack">
+            <div class="tabpane active" id="t1">
+              <div class="stack">
+                <div class="box">
+                  <h5>Thông tin chủ sân</h5>
+                  <div class="kv">
+                    <div><small>Họ và tên</small><b>Hoàng Thị Lan</b></div>
+                    <div><small>Loại khách hàng</small><b>Chủ sân cá nhân</b></div>
+                    <div><small>Ngày tham gia</small><b>23/08/2026</b></div>
+                    <div><small>Người phụ trách</small><b>Nguyễn Minh Khánh - CSKH</b></div>
+                  </div>
+                </div>
+                <div class="box">
+                  <h5>Thông tin xuất hóa đơn</h5>
+                  <div class="kv">
+                    <div><small>Tên đơn vị / Hộ kinh doanh</small><b>Hộ kinh doanh Sân Pickleball Lan Anh</b></div>
+                    <div><small>Mã số thuế</small><b>0318456729</b></div>
+                    <div><small>Địa chỉ xuất hóa đơn</small><b>28 Đường số 12, P. An Khánh, TP. Hồ Chí Minh</b></div>
+                    <div><small>Email nhận hóa đơn</small><b>hoadon@lananh.vn</b></div>
+                  </div>
+                  <div class="internal"><b>Ghi chú nội bộ</b>Ưu tiên liên hệ qua Zalo sau 14:00. Chủ sân muốn gửi gói Starter; gửi thông tin chuyển khoản trước khi gọi xác nhận gia hạn.</div>
+                </div>
+              </div>
+            </div>
+            <div class="tabpane" id="t2"><div class="box"><h5>Cơ sở &amp; sân</h5><p class="s7">Sân Pickleball Lan Anh · 12 sân · Đang hoạt động.</p></div></div>
+            <div class="tabpane" id="t3"><div class="box"><h5>Gói thuê &amp; thanh toán</h5><p class="s7">Gói Starter 249.000 ₫/tháng. Kỳ tiếp theo đang chờ thanh toán.</p></div></div>
+            <div class="tabpane" id="t4"><div class="box"><h5>Lịch sử chăm sóc</h5><p class="s7">30/10/2026 · Nhắc gia hạn qua Zalo. Hẹn tiếp theo 02/11/2026 14:30.</p></div></div>
+
+            <div class="box">
+              <h5>Cơ sở &amp; sân <a href="#" data-on="a12">Xem 1 cơ sở →</a></h5>
+              <div class="facility">
+                <div class="fi"><svg><use href="#i-store"/></svg></div>
+                <div><b>Sân Pickleball Lan Anh</b><small>28 Đường số 12, P. An Khánh, TP. Hồ Chí Minh</small></div>
+                <span class="pill green">● Đang hoạt động</span>
+              </div>
+              <div class="fac-foot"><span>Pickleball · 12 sân</span><span>Quản lý: Hoàng Thị Lan · 0907 654 321</span></div>
+            </div>
+          </div>
+
+          <div class="stack">
+            <div class="box">
+              <h5>Gói thuê &amp; thanh toán <a href="#" data-on="a12">Chi tiết →</a></h5>
+              <div class="plan">
+                <div class="pi"><svg><use href="#i-box"/></svg></div>
+                <div><b>Starter</b><small>249.000 ₫ / tháng</small></div>
+                <span class="pill green">● Đã thanh toán</span>
+              </div>
+              <div class="row"><span>Hết hạn kỳ hiện tại</span><b>22/11/2026</b></div>
+              <!-- Đã sửa màu chữ thường từ xanh dương sang chữ tối tránh nhầm với liên kết -->
+              <div class="row"><span class="s8">Còn 22 ngày · Ứng dụng tiếp tục hoạt động.</span></div>
+              <div class="sep"></div>
+              <div class="row"><span>Cơ sở: 1 / 1</span><b>Sân: 12 / 15</b></div>
+              <div class="sep"></div>
+              <div class="next">
+                <div class="row"><b class="s9">Gia hạn kỳ tiếp theo</b><span class="pill amber">▲ Chờ thanh toán</span></div>
+                <div class="row"><span>23/11/2026 – 22/12/2026</span></div>
+                <div class="row"><span>Ghi nhận 30/10/2026 · 1 tháng</span><span class="big">249.000 ₫</span></div>
+                <div class="row s10">Chưa kích hoạt · Chỉ cập nhật thời hạn sau khi xác nhận thanh toán.</div>
+              </div>
+            </div>
+            <div class="box">
+              <h5>Chăm sóc gần nhất <a href="#" data-on="a12">Lịch sử →</a></h5>
+              <div class="care">
+                <div class="ic"><svg><use href="#i-chat"/></svg></div>
+                <div><b>Nhắc gia hạn qua Zalo</b><small>30/10/2026 · 15:20 · Nguyễn Minh Khánh</small>
+                  <p>Đã gửi thông tin thanh toán. Chị Lan xác nhận tiếp tục gói Starter và hẹn phản hồi ngày 02/11.</p></div>
+              </div>
+              <div class="nextcare"><b>Tiếp theo · 02/11/2026, 14:30</b>Gửi lại thông tin chuyển khoản, nhận xác nhận thanh toán kỳ gia hạn.</div>
+            </div>
+          </div>
+        </div>
+        <div class="d-foot"><span>Dữ liệu minh họa · Không phải thông tin khách hàng thực tế</span><span>Thông tin tại ngày 31/10/2026</span></div>
+      </section>
+
+      <!-- ============ NEW / EDIT COURT ============ -->
+      <section class="view" id="view-court-new">
+        <div class="crumb"><a href="#courts"><svg class="s6"><use href="#i-left"/></svg>Quản lý sân</a> / <b id="cCrumb">Thêm mới</b></div>
+        <h1 class="title" id="cTitle">Thêm sân mới</h1>
+        <p class="subtitle" id="cSub">Nhập thông tin chủ sân và sân để đăng ký vào hệ thống.</p>
+        <div class="c-layout">
+          <form class="w-form" id="cForm" novalidate>
+            <h5>Thông tin chủ sân</h5>
+            <div class="fld">
+              <label for="cOwner">Họ tên chủ sân <span class="req">*</span></label>
+              <input id="cOwner" autocomplete="off" placeholder="Nhập họ tên chủ sân">
+              <span class="err" id="eCOwner"></span>
+            </div>
+            <div class="fgrid">
+              <div class="fld">
+                <label for="cPhone">Số điện thoại <span class="req">*</span></label>
+                <input id="cPhone" inputmode="tel" autocomplete="off" placeholder="VD: 0907 654 321">
+                <span class="err" id="eCPhone"></span>
+              </div>
+              <div class="fld">
+                <label for="cEmail">Email <span class="req">*</span></label>
+                <input id="cEmail" type="email" autocomplete="off" placeholder="Nhập địa chỉ email">
+                <span class="err" id="eCEmail"></span>
+              </div>
+            </div>
+
+            <h5>Thông tin sân</h5>
+            <div class="fld">
+              <label for="cName">Tên sân <span class="req">*</span></label>
+              <input id="cName" autocomplete="off" placeholder="Nhập tên sân">
+              <span class="err" id="eCName"></span>
+            </div>
+            <div class="fld">
+              <label for="cAddr">Địa chỉ sân <span class="req">*</span></label>
+              <input id="cAddr" autocomplete="off" placeholder="Nhập địa chỉ sân">
+              <span class="err" id="eCAddr"></span>
+            </div>
+            <div class="fld">
+              <label for="cPrice">Giá sân (đ / giờ) <span class="req">*</span></label>
+              <input id="cPrice" inputmode="numeric" autocomplete="off" placeholder="VD: 120.000">
+              <span class="err" id="eCPrice"></span>
+            </div>
+
+            <h5>Tài khoản nhận tiền của chủ sân</h5>
+            <div class="fld">
+              <label for="cBank">Tên ngân hàng <span class="req">*</span></label>
+              <input id="cBank" list="bankList" autocomplete="off" placeholder="Chọn hoặc nhập tên ngân hàng">
+              <span class="err" id="eCBank"></span>
+            </div>
+            <div class="fgrid">
+              <div class="fld">
+                <label for="cAcc">Số tài khoản <span class="req">*</span></label>
+                <input id="cAcc" inputmode="numeric" autocomplete="off" placeholder="Nhập số tài khoản">
+                <span class="err" id="eCAcc"></span>
+              </div>
+              <div class="fld">
+                <label for="cAccName">Tên chủ tài khoản</label>
+                <input id="cAccName" autocomplete="off" placeholder="Mặc định là họ tên chủ sân">
+              </div>
+            </div>
+
+            <div class="btns">
+              <button class="btn" type="button" data-on="a13">Hủy</button>
+              <button class="btn primary" type="submit" id="cSubmit">Lưu sân</button>
+            </div>
+          </form>
+
+          <aside class="img-panel">
+            <h5>Ảnh của sân</h5>
+            <p class="img-sub">Tối đa 10 ảnh (JPG, PNG, WebP), mỗi ảnh không quá 5MB. Ảnh đầu tiên là ảnh đại diện.</p>
+            <div class="dropzone" id="dz" tabindex="0" role="button" aria-label="Thêm ảnh sân">
+              <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg>
+              <b>Kéo thả ảnh vào đây</b>
+              <span>hoặc <u>chọn ảnh từ máy</u></span>
+            </div>
+            <input type="file" id="cImgInput" accept="image/jpeg,image/png,image/webp" multiple hidden>
+            <div class="img-grid" id="imgGrid"></div>
+            <div class="img-count"><span id="imgCount">0/10 ảnh</span><span>Bấm ★ để đặt ảnh đại diện</span></div>
+            <span class="err" id="eCImg"></span>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ============ WITHDRAW ============ -->
+      <section class="view" id="view-withdraw">
+        <div class="crumb"><a href="#home"><svg class="s6"><use href="#i-left"/></svg>Trang chủ</a> / <b>Rút tiền</b></div>
+        <h1 class="title">Rút tiền</h1>
+        <p class="subtitle">Rút doanh thu đang giữ trên hệ thống về tài khoản thụ hưởng.</p>
+        <div class="w-wrap">
+          <div class="w-balance">
+            <small>Tổng số tiền trên hệ thống chưa được rút</small>
+            <b id="wBalance">0 đ</b>
+          </div>
+          <div class="w-ok" id="wOk" hidden></div>
+          <form class="w-form" id="wForm" novalidate>
+            <div class="fld">
+              <label for="wAmount">Số tiền muốn rút (đ)</label>
+              <input id="wAmount" inputmode="numeric" autocomplete="off" placeholder="Nhập số tiền muốn rút">
+              <div class="hint"><span id="wMax"></span><a id="wAll">Rút toàn bộ</a></div>
+              <span class="err" id="eAmount"></span>
+            </div>
+            <div class="fld">
+              <label for="wBank">Tên ngân hàng</label>
+              <input id="wBank" list="bankList" autocomplete="off" placeholder="Chọn hoặc nhập tên ngân hàng">
+              <datalist id="bankList">
+                <option value="Vietcombank (VCB)"><option value="VietinBank (CTG)"><option value="BIDV">
+                <option value="Agribank"><option value="Techcombank (TCB)"><option value="MB Bank (MBB)">
+                <option value="ACB"><option value="VPBank"><option value="TPBank"><option value="Sacombank (STB)">
+                <option value="HDBank"><option value="VIB"><option value="SHB"><option value="OCB">
+                <option value="MSB"><option value="SeABank"><option value="Eximbank (EIB)"><option value="LPBank">
+                <option value="Nam A Bank"><option value="Bac A Bank"><option value="ABBank"><option value="Cake by VPBank">
+              </datalist>
+              <span class="err" id="eBank"></span>
+            </div>
+            <div class="fld">
+              <label for="wAcc">Số tài khoản thụ hưởng</label>
+              <input id="wAcc" inputmode="numeric" autocomplete="off" placeholder="Nhập số tài khoản thụ hưởng">
+              <span class="err" id="eAcc"></span>
+            </div>
+            <div class="fld">
+              <label for="wName">Tên tài khoản thụ hưởng</label>
+              <input id="wName" autocomplete="off" placeholder="Nhập tên tài khoản thụ hưởng">
+              <span class="err" id="eName"></span>
+            </div>
+            <div class="btns">
+              <button class="btn" type="button" data-on="a14">Hủy</button>
+              <button class="btn primary" type="submit">Xác nhận rút</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- ============ SETTINGS ============ -->
+      <section class="view" id="view-settings">
+        <h1 class="title">Cài đặt hệ thống</h1>
+        <p class="subtitle">Quản lý thông tin tài khoản quản trị, các gói dịch vụ và bảo mật tài khoản.</p>
+        <div class="set-grid">
+          <div>
+            <div class="sbox2">
+              <h5>Thông tin tài khoản quản trị</h5>
+              <div class="acc-head">
+                <div class="acc-ava" id="sAva">K</div>
+                <div><b class="s11" id="sAvaName">Khánh</b><br><span class="pill green">● Quản trị viên</span></div>
+              </div>
+              <div class="fgrid2">
+                <div class="fld"><label for="sName">Tên quản trị viên</label><input id="sName" value="Khánh" autocomplete="off"><span class="serr" id="eSName"></span></div>
+                <div class="fld"><label for="sRole">Vai trò hệ thống</label><input id="sRole" value="Quản trị viên" readonly></div>
+                <div class="fld"><label for="sPhone">Số điện thoại</label><input id="sPhone" value="0909 123 456" inputmode="tel" autocomplete="off"><span class="serr" id="eSPhone"></span></div>
+                <div class="fld"><label for="sEmail">Email</label><input id="sEmail" value="khanh@sportcourt.vn" autocomplete="off"><span class="serr" id="eSEmail"></span></div>
+              </div>
+              <div class="btns"><button class="btn" type="button" id="sAccReset">Hoàn tác</button><button class="btn primary" type="button" id="sAccSave">Lưu thông tin</button></div>
+            </div>
+
+            <div class="sbox2">
+              <h5>Cài đặt gói dịch vụ</h5>
+              <p class="s-desc">Thiết lập giá thuê theo chu kỳ. Chu kỳ đang tắt sẽ không hiển thị cho chủ sân khi đăng ký hoặc gia hạn.</p>
+              <div class="plan-wrap">
+                <table class="plan-tbl">
+                  <thead><tr><th>Chu kỳ</th><th>Giá gói (đ)</th><th>Quy đổi / tháng</th><th>Tiết kiệm</th><th>Áp dụng</th></tr></thead>
+                  <tbody>
+                    <tr data-m="1"><td><b>1 tháng</b></td><td><input class="pin" inputmode="numeric" autocomplete="off" aria-label="Giá gói 1 tháng"></td><td class="pm">—</td><td class="ps">—</td><td><label class="sw"><input type="checkbox" class="pon" checked><i></i></label></td></tr>
+                    <tr data-m="3"><td><b>3 tháng</b></td><td><input class="pin" inputmode="numeric" autocomplete="off" aria-label="Giá gói 3 tháng"></td><td class="pm">—</td><td class="ps">—</td><td><label class="sw"><input type="checkbox" class="pon" checked><i></i></label></td></tr>
+                    <tr data-m="6"><td><b>6 tháng</b></td><td><input class="pin" inputmode="numeric" autocomplete="off" aria-label="Giá gói 6 tháng"></td><td class="pm">—</td><td class="ps">—</td><td><label class="sw"><input type="checkbox" class="pon" checked><i></i></label></td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <span class="serr" id="ePlan"></span>
+              <p class="s-note">"Tiết kiệm" được tính so với việc thanh toán liên tiếp theo gói 1 tháng.</p>
+              <div class="btns"><button class="btn" type="button" id="sPlanReset">Hoàn tác</button><button class="btn primary" type="button" id="sPlanSave">Lưu gói dịch vụ</button></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="sbox2">
+              <h5>Đổi mật khẩu</h5>
+              <form id="pwForm" novalidate>
+                <div class="fld"><label for="pwOld">Mật khẩu hiện tại</label><input id="pwOld" type="password" autocomplete="current-password" placeholder="Nhập mật khẩu hiện tại"><span class="serr" id="ePwOld"></span></div>
+                <div class="fld"><label for="pwNew">Mật khẩu mới</label><input id="pwNew" type="password" autocomplete="new-password" placeholder="Tối thiểu 8 ký tự, gồm chữ và số"><span class="serr" id="ePwNew"></span></div>
+                <div class="fld"><label for="pwCf">Xác nhận mật khẩu mới</label><input id="pwCf" type="password" autocomplete="new-password" placeholder="Nhập lại mật khẩu mới"><span class="serr" id="ePwCf"></span></div>
+                <div class="btns"><button class="btn" type="reset">Hủy</button><button class="btn primary" type="submit">Cập nhật mật khẩu</button></div>
+              </form>
+            </div>
+            <div class="sbox2">
+              <h5>Bảo mật tài khoản</h5>
+              <div class="toggle"><span>Xác thực 2 yếu tố<small>Yêu cầu mã xác nhận khi đăng nhập</small></span><label class="sw"><input type="checkbox" data-sec="Xác thực 2 yếu tố" checked><i></i></label></div>
+              <div class="toggle"><span>Lưu nhật ký hoạt động<small>Ghi lại các thao tác của quản trị viên</small></span><label class="sw"><input type="checkbox" data-sec="Nhật ký hoạt động" checked><i></i></label></div>
+              <div class="toggle"><span>Cảnh báo đăng nhập lạ<small>Gửi email khi có thiết bị mới đăng nhập</small></span><label class="sw"><input type="checkbox" data-sec="Cảnh báo đăng nhập lạ"><i></i></label></div>
+            </div>
+            <div class="sbox2 logout">
+              <h5>Đăng xuất</h5>
+              <p>Đăng xuất khỏi tài khoản quản trị hiện tại.</p>
+              <button class="btn s12" data-on="a4">Đăng xuất</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<!-- Toast hỗ trợ Hoàn tác (Undo) -->
+<div class="toast" id="toast"><span id="toastMsg"></span><button type="button" class="undo" id="toastUndo" hidden>Hoàn tác</button></div>
+
+<!-- Pop-up menu phân tách ranh giới Sửa / Xóa -->
+<div class="menu-pop" id="menuPop" role="menu" hidden>
+  <button type="button" role="menuitem" data-act="edit"><svg viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg>Sửa thông tin</button>
+  <hr>
+  <button type="button" role="menuitem" class="del" data-act="del"><svg viewBox="0 0 24 24"><path d="M3 6h18M8 6V4a1 1 0 011-1h6a1 1 0 011 1v2M19 6l-1 14a2 2 0 01-2 2H8a2 2 0 01-2-2L5 6M10 11v6M14 11v6"/></svg>Xóa sân</button>
+</div>
+
+<div class="modal" id="delModal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="delTitle">
+    <h4 id="delTitle">Xác nhận xóa sân</h4>
+    <p id="delText"></p>
+    <div class="btns"><button class="btn" type="button" id="delCancel">Hủy</button><button class="btn danger" type="button" id="delOk">Xóa sân</button></div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
